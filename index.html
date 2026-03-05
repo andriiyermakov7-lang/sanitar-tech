@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanitär Tech Winterthur – Sanitär, Heizung & Solar | 24/7 Notdienst</title>
+    <meta name="description"
+        content="Sanitär Tech AG in Winterthur – Ihr Fachmann für Sanitär, Heizung, Solar & 3D-Badplanung. 24/7 Notdienst: 052 202 44 64. Meisterbetrieb mit langjähriger Erfahrung.">
+    <meta name="keywords"
+        content="Sanitär Winterthur, Heizung Winterthur, Solar Winterthur, Notdienst Sanitär, Badezimmer Planung, Sanitär Tech, Klempner Winterthur, 24h Service">
+    <meta name="author" content="Sanitär Tech AG">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Sanitär Tech Winterthur – Sanitär, Heizung & Solar">
+    <meta property="og:description"
+        content="Meisterbetrieb in Winterthur. 24/7 Notdienst für Sanitär, Heizung und Solar. Rufen Sie uns an: 052 202 44 64">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sanitär-tech.ch">
+    <link rel="canonical" href="https://sanitär-tech.ch">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Plumber",
+        "name": "Sanitär Tech AG",
+        "url": "https://sanitär-tech.ch",
+        "telephone": "+41522024464",
+        "email": "info@sanitaer-tech.ch",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Riedhofstrasse 65",
+            "addressLocality": "Winterthur",
+            "postalCode": "8408",
+            "addressCountry": "CH"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "47.5160561",
+            "longitude": "8.6945125"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "areaServed": "Winterthur und Umgebung",
+        "priceRange": "$$",
+        "description": "Meisterbetrieb für Sanitär, Heizung und Solar in Winterthur. 24/7 Notdienst."
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- ===== FLOATING ACTION BAR ===== -->
+    <div class="floating-bar" id="floatingBar">
+        <a href="tel:+41522024464" class="float-btn float-phone" aria-label="Anrufen">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            <span>Anrufen</span>
+        </a>
+        <a href="https://wa.me/41522024464" target="_blank" class="float-btn float-whatsapp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                    d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+            </svg>
+            <span>WhatsApp</span>
+        </a>
+        <a href="tel:+41522024464" class="float-btn float-emergency" aria-label="Notdienst">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            <span>24/7 Notdienst</span>
+            <div class="pulse-ring"></div>
+        </a>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="images/logo.svg" alt="Sanitär Tech Logo" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <button class="nav-close" id="navClose" aria-label="Menü schließen">&#x2715;</button>
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Dienstleistungen</a>
+                <a href="#about" class="nav-link">Über Uns</a>
+                <a href="#advantages" class="nav-link">Vorteile</a>
+                <a href="#emergency" class="nav-link">Notdienst</a>
+                <a href="#contact" class="nav-link">Kontakt</a>
+            </div>
+            <a href="tel:+41522024464" class="nav-phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+                    <path
+                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                </svg>
+                052 202 44 64
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO with fullscreen background image + parallax ===== -->
+    <header class="hero" id="home">
+        <div class="hero-bg-wrap">
+            <div class="hero-bg" style="background-image:url('images/hero-bg.png')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-content">
+
+            <h1 class="hero-title reveal">
+                Ihr Experte für<br>
+                <span class="gradient-text">Sanitär, Heizung &amp; Solar</span><br>
+                in Winterthur
+            </h1>
+            <p class="hero-subtitle reveal">
+                Qualität hat einen Namen — Sanitär Tech. Wir sind 24 Stunden, 365 Tage im Jahr für Sie da.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#contact" class="btn btn-primary">Kostenlose Beratung</a>
+                <a href="tel:+41522024464" class="btn btn-outline">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                        <path
+                            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                    Jetzt anrufen
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Mehr erfahren</span>
+            <div class="scroll-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="12">0</span>
+                    <span class="stat-label">Jahre Erfahrung</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="1500">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Einsätze abgeschlossen</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-label">Stunden / 7 Tage Service</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="99">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Kundenzufriedenheit</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Unsere Dienstleistungen</span>
+                <h2 class="section-title">Wir sind gerne für Sie da &amp; beraten Sie persönlich</h2>
+                <p class="section-desc">Ihr Fachmann für sämtliche Installationen in Neu- und Umbauten. Für private
+                    Einfamilienhaus- oder Grossprojekte — profitieren Sie von unserer Auftragsabwicklung aus einer Hand.
+                </p>
+            </div>
+            <div class="services-grid">
+                <!-- Sanitär -->
+                <article class="service-card glass-card reveal" id="sanitaer">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M50 15v20M50 35c-10 0-18 8-18 18v5h36v-5c0-10-8-18-18-18z" />
+                            <rect x="28" y="58" width="44" height="8" rx="3" />
+                            <path d="M38 66v19M62 66v19M38 85h24" />
+                            <circle cx="50" cy="10" r="4" />
+                            <path d="M20 30c-3 5-3 12 0 17M80 30c3 5 3 12 0 17" opacity="0.4" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Sanitär</h3>
+                    <p class="service-desc">Ihr Fachmann für sämtliche sanitären Installationen sowie
+                        Kücheninstallationen. Private Badezimmer haben sich in genussvolle Wellnessoasen verwandelt —
+                        wir kombinieren Genuss mit Funktionalität.</p>
+                    <ul class="service-features">
+                        <li>Komplette Hausinstallation</li>
+                        <li>Badezimmer-Gestaltung & Ausführung</li>
+                        <li>Kücheninstallationen</li>
+                        <li>Reparaturen & Wartung</li>
+                    </ul>
+                    <a href="#" class="service-link">Mehr erfahren →</a>
+                </article>
+
+                <!-- Heizung -->
+                <article class="service-card glass-card reveal" id="heizung">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="25" y="20" width="50" height="60" rx="5" />
+                            <line x1="35" y1="35" x2="65" y2="35" />
+                            <line x1="35" y1="50" x2="65" y2="50" />
+                            <line x1="35" y1="65" x2="65" y2="65" />
+                            <circle cx="50" cy="42" r="3" />
+                            <path d="M42 10v10M50 10v10M58 10v10" />
+                            <path d="M30 80v5h40v-5" opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Heizung</h3>
+                    <p class="service-desc">Fachgerechte Neuinstallationen oder Ersatz Ihrer bestehenden Heizung. Dank
+                        neuer Technologien ist der Energieverbrauch markant gesunken — das freut die Umwelt und Ihr
+                        Budget.</p>
+                    <ul class="service-features">
+                        <li>Installation & Wartung aller Heizsysteme</li>
+                        <li>Energieberatung & Kostensenkung</li>
+                        <li>Alte Anlagen ersetzen & sparen</li>
+                        <li>Erdsondenbohrungen mit Partnern</li>
+                    </ul>
+                    <a href="#" class="service-link">Mehr erfahren →</a>
+                </article>
+
+                <!-- Solar -->
+                <article class="service-card glass-card reveal" id="solar">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="50" cy="45" r="15" />
+                            <line x1="50" y1="15" x2="50" y2="22" />
+                            <line x1="50" y1="68" x2="50" y2="75" />
+                            <line x1="22" y1="45" x2="29" y2="45" />
+                            <line x1="71" y1="45" x2="78" y2="45" />
+                            <line x1="30" y1="25" x2="35" y2="30" />
+                            <line x1="65" y1="60" x2="70" y2="65" />
+                            <line x1="70" y1="25" x2="65" y2="30" />
+                            <line x1="35" y1="60" x2="30" y2="65" />
+                            <rect x="25" y="78" width="50" height="8" rx="2" />
+                            <line x1="35" y1="78" x2="35" y2="86" />
+                            <line x1="50" y1="78" x2="50" y2="86" />
+                            <line x1="65" y1="78" x2="65" y2="86" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Solar</h3>
+                    <p class="service-desc">Nutzen Sie die Kraft der Sonne. Wir planen und installieren Solaranlagen für
+                        die Warmwasserbereitung und die Heizungsunterstützung. Unabhängig von steigenden Energiekosten.
+                    </p>
+                    <ul class="service-features">
+                        <li>Solarthermische Anlagen</li>
+                        <li>Warmwasserbereitung & Heizungsunterstützung</li>
+                        <li>Staatliche Förderung nutzen</li>
+                        <li>Wartung & Reparatur</li>
+                    </ul>
+                    <a href="#" class="service-link">Mehr erfahren →</a>
+                </article>
+
+                <!-- 3D Visualisierung -->
+                <article class="service-card glass-card reveal" id="visualisierung">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 30l30-15 30 15v40l-30 15-30-15z" />
+                            <path d="M20 30l30 15 30-15" />
+                            <line x1="50" y1="45" x2="50" y2="85" />
+                            <path d="M35 22.5l30 15" opacity="0.3" />
+                            <path d="M35 52.5v-15" opacity="0.3" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">3D Visualisierung</h3>
+                    <p class="service-desc">Ein neues Bad für Ihr Zuhause ist eine Investition fürs Leben. Stellen Sie
+                        Ihre Wünsche und Bedürfnisse bei der Planung in den Vordergrund — mit unserer realistischen
+                        3D-Badplanung.</p>
+                    <ul class="service-features">
+                        <li>Fotorealistische 3D-Darstellung</li>
+                        <li>Individuelle Bad-Gestaltung</li>
+                        <li>Material- & Farbauswahl</li>
+                        <li>Exklusiv-Bad Konzepte</li>
+                    </ul>
+                    <a href="#" class="service-link">Mehr erfahren →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PARALLAX DIVIDER ===== -->
+    <div class="parallax-divider" style="background-image:url('images/services-parallax.png')">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <h2>Technik vom Meisterbetrieb</h2>
+            <p>Wir arbeiten als Team Hand in Hand und geben jeden Tag unser Bestes, um die optimale Lösung für Sie zu
+                finden.</p>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <span class="section-tag">Über Uns</span>
+                    <h2 class="section-title">Qualität hat einen Namen — <span class="gradient-text">Sanitär Tech</span>
+                    </h2>
+                    <p>Unser junges und dynamisches Team ist der Schlüssel zum Erfolg von Sanitär Tech. Mit Motivation,
+                        fachlicher Kompetenz und hohem Verantwortungsbewusstsein tragen unsere Mitarbeiter zum grossen
+                        Erfolg unseres Unternehmens bei.</p>
+                    <p>Das Team besteht ausschliesslich aus qualifizierten Mitarbeitern, die durch abgeschlossene
+                        Berufsausbildung, permanente Fortbildung und langjährige Berufserfahrung ein hohes Mass an
+                        Know-How mitbringen.</p>
+                    <p>Das Unternehmen Sanitär Tech AG wurde Anfang 2014 von Geschäftsführer <strong>Albert
+                            Kastrati</strong> gegründet und bezweckt die Planung und Ausführung von Arbeiten aller Art
+                        im Sanitärbereich. Durch den Zusammenschluss einzelner Erfahrungen haben wir uns zum Ziel
+                        gesetzt, in der Region Winterthur und Umgebung den bestmöglichen Service anzubieten.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="28"
+                                height="28">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Meisterbetrieb</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="28"
+                                height="28">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Qualifizierte Fachleute</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="28"
+                                height="28">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Alles aus einer Hand</span>
+                        </div>
+                        <div class="about-feature">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="28"
+                                height="28">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>24/7 Notdienst</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual reveal">
+                    <div class="about-photo-card">
+                        <img src="images/albert-kastrati.png" alt="Sanitär Tech — Kostenlose Beratung"
+                            class="about-photo">
+                        <div class="about-photo-info">
+                            <h3>sanitaer-tech.ch</h3>
+                            <p>Kostenlose Erstberatung — wir beraten Sie gerne persönlich und unverbindlich zu Ihrem
+                                Anliegen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADVANTAGES ===== -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Warum Sanitär Tech</span>
+                <h2 class="section-title">Ihre Vorteile auf einen Blick</h2>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M50 15l10 20h22l-18 13 7 22-21-15-21 15 7-22-18-13h22z" />
+                        </svg>
+                    </div>
+                    <h3>Meisterqualität</h3>
+                    <p>Ausschliesslich qualifizierte Mitarbeiter mit abgeschlossener Berufsausbildung und permanenter
+                        Fortbildung.</p>
+                </div>
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="50" cy="50" r="30" />
+                            <polyline points="50 30 50 50 65 55" />
+                            <circle cx="50" cy="50" r="3" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>24/7 Erreichbar</h3>
+                    <p>Unsere Kundenservicemonteure sind rund um die Uhr für Sie da — auch abends, am Wochenende und an
+                        Feiertagen.</p>
+                </div>
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="20" y="30" width="60" height="40" rx="5" />
+                            <path d="M20 45h60" />
+                            <circle cx="35" cy="57" r="4" />
+                            <path d="M55 55h15M55 61h10" />
+                        </svg>
+                    </div>
+                    <h3>Faire Preise</h3>
+                    <p>Transparente Kalkulation und faire Preise. Wir rechnen für Sie, ob und ab wann sich eine
+                        Neuinstallation lohnt.</p>
+                </div>
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M50 20c-16 0-30 14-30 30s30 35 30 35 30-19 30-35-14-30-30-30z" />
+                            <circle cx="50" cy="48" r="10" />
+                        </svg>
+                    </div>
+                    <h3>Lokal in Winterthur</h3>
+                    <p>Wir kennen die Region Winterthur und Umgebung bestens und sind schnell bei Ihnen vor Ort.</p>
+                </div>
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M50 20v15M50 65v15" />
+                            <path d="M20 50h15M65 50h15" />
+                            <circle cx="50" cy="50" r="8" />
+                            <path d="M35 35l7 7M58 58l7 7M65 35l-7 7M42 58l-7 7" />
+                            <circle cx="50" cy="50" r="25" stroke-dasharray="5 5" opacity="0.3" />
+                        </svg>
+                    </div>
+                    <h3>Alles aus einer Hand</h3>
+                    <p>Von der Beratung über die Planung und Realisierung führen wir den Auftrag komplett aus einer Hand
+                        aus.</p>
+                </div>
+                <div class="advantage-item reveal">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M25 75V40l25-20 25 20v35H25z" />
+                            <rect x="40" y="55" width="20" height="20" />
+                            <path d="M40 55h20M50 55v20" />
+                            <path d="M15 42l35-27 35 27" />
+                        </svg>
+                    </div>
+                    <h3>Wartungsverträge</h3>
+                    <p>Sichern Sie den Wert Ihrer Anlagen. Wartungsverträge für Einzelanlagen oder das gesamte
+                        Anlagesystem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EMERGENCY / NOTDIENST ===== -->
+    <section class="emergency" id="emergency">
+        <div class="container">
+            <div class="emergency-content reveal">
+                <div class="emergency-icon-wrap">
+                    <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M60 20L15 95h90L60 20z" stroke="var(--emergency)" />
+                        <line x1="60" y1="50" x2="60" y2="70" stroke="var(--emergency)" stroke-width="3" />
+                        <circle cx="60" cy="80" r="3" fill="var(--emergency)" stroke="none" />
+                    </svg>
+                    <div class="emergency-pulse"></div>
+                </div>
+                <h2 class="emergency-title">24/7 <span class="gradient-text">Notdienst</span></h2>
+                <p class="emergency-subtitle">Diese Nummer lässt Sie ruhig schlafen</p>
+                <a href="tel:+41522024464" class="emergency-phone">052 202 44 64</a>
+                <p class="emergency-desc">Tropfende Wasserhähne? Verstopfte Rohre? Heizung ausgefallen? Verlassen Sie
+                    sich auf unseren 24-Stunden-Service. Unsere Kundenservicemonteure sind rasch bei Ihnen — die
+                    Servicefahrzeuge sind mit allem ausgestattet, was für eine rasche Schadensbehebung nötig ist.</p>
+                <div class="emergency-actions">
+                    <a href="tel:+41522024464" class="btn btn-emergency">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"
+                            height="22">
+                            <path
+                                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                        </svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://wa.me/41522024464" target="_blank" class="btn btn-outline-light">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"
+                            height="22">
+                            <path
+                                d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+                        </svg>
+                        WhatsApp Notdienst
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICE & WARTUNG ===== -->
+    <section class="service-maintenance" id="service">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Service & Leistungen</span>
+                <h2 class="section-title">Professioneller Service für Ihre Anlagen</h2>
+            </div>
+            <div class="maintenance-grid">
+                <div class="maintenance-card glass-card reveal">
+                    <div class="maintenance-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M60 25l15-15 15 15-15 15z" />
+                            <path d="M55 30L25 60" />
+                            <path d="M15 70l15-15 10 10-15 15z" />
+                            <path d="M70 50v25c0 5-4 10-10 10H40" />
+                        </svg>
+                    </div>
+                    <h3>Reparaturen</h3>
+                    <p>Tropfender Wasserhahn, verstopfter Ablauf, defektes Lavabo? Unsere Kundenservicemonteure sind
+                        rund um die Uhr für Sie da und haben alles Notwendige dabei.</p>
+                </div>
+                <div class="maintenance-card glass-card reveal">
+                    <div class="maintenance-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="20" y="15" width="60" height="70" rx="5" />
+                            <path d="M35 35h30M35 50h30M35 65h15" />
+                            <polyline points="65 50 70 55 80 40" stroke-width="3" />
+                        </svg>
+                    </div>
+                    <h3>Wartungsverträge</h3>
+                    <p>Was beim Auto der Service ist, ist bei Haustechnikanlagen die Wartung. Ein Wartungsvertrag erhält
+                        den Wert Ihrer Investitionen: Ihre Anlagen funktionieren wirtschaftlicher und leben länger.</p>
+                </div>
+                <div class="maintenance-card glass-card reveal">
+                    <div class="maintenance-icon">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="50" cy="50" r="30" />
+                            <path d="M50 30v20l12 12" />
+                            <path d="M75 25l5-5M80 30l5 0M75 20l0-5" />
+                        </svg>
+                    </div>
+                    <h3>Schnelle Reaktionszeit</h3>
+                    <p>In Notfällen sind wir rasch zur Stelle. So bleibt Ihr Schaden minimal und Ihr Wohnkomfort
+                        gesichert. Unsere Servicefahrzeuge sind voll ausgestattet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOLAR BENEFITS with photo instead of icon ===== -->
+    <section class="solar-benefits" id="solar-benefits">
+        <div class="container">
+            <div class="solar-grid">
+                <div class="solar-content reveal">
+                    <span class="section-tag">Solarenergie</span>
+                    <h2 class="section-title">Die Vorteile einer <span class="gradient-text">Solaranlage</span></h2>
+                    <p>Die Sonneneinstrahlung in der Schweiz liegt zwischen 1'000 und 1'500 kWh pro m² und Jahr — das
+                        entspricht dem Energiegehalt von 100 Liter Heizöl, die Ihnen die Sonne kostenlos zur Verfügung
+                        stellt.</p>
+                    <ul class="solar-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="24"
+                                height="24">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            Umweltfreundliche und kostenlose Energiequelle
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="24"
+                                height="24">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            Unabhängig von Preiserhöhungen bei Brennstoffen
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="24"
+                                height="24">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            Wertsteigerung des Eigenheims
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="24"
+                                height="24">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            Lange Lebensdauer & geringe Wartungskosten
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="24"
+                                height="24">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            Solartechnik wird staatlich gefördert
+                        </li>
+                    </ul>
+                </div>
+                <div class="solar-visual reveal">
+                    <div class="solar-photo-wrap">
+                        <img src="images/solar-bg.png" alt="Solaranlage auf Schweizer Dach" class="solar-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Kontakt</span>
+                <h2 class="section-title">Wir freuen uns über Ihren Kontakt</h2>
+            </div>
+            <div class="contact-grid">
+                <!-- Form -->
+                <div class="contact-form-wrap glass-card reveal">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="formName" name="name" required placeholder=" ">
+                            <label for="formName">Ihr Name *</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="formEmail" name="email" required placeholder=" ">
+                                <label for="formEmail">E-Mail *</label>
+                                <div class="form-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="formPhone" name="phone" placeholder=" ">
+                                <label for="formPhone">Telefon</label>
+                                <div class="form-line"></div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select id="formService" name="service" required>
+                                <option value="" disabled selected></option>
+                                <option value="sanitaer">Sanitär</option>
+                                <option value="heizung">Heizung</option>
+                                <option value="solar">Solar</option>
+                                <option value="3d">3D Visualisierung</option>
+                                <option value="notdienst">Notdienst</option>
+                                <option value="andere">Andere</option>
+                            </select>
+                            <label for="formService">Dienstleistung *</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="formMessage">Ihre Nachricht *</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Nachricht senden</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                                height="20">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="48"
+                                height="48">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="8 12 11 15 16 9" />
+                            </svg>
+                            <p>Vielen Dank! Wir werden uns in Kürze bei Ihnen melden.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Map & Info -->
+                <div class="contact-info reveal">
+                    <div class="contact-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2693.2!2d8.6945125!3d47.5160561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479a9b5c5e2886b7%3A0x23711f86f7779e9b!2sRiedhofstrasse%2065%2C%208408%20Winterthur!5e0!3m2!1sde!2sch!4v1"
+                            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="Sanitär Tech Standort Winterthur">
+                        </iframe>
+                    </div>
+                    <div class="contact-details glass-card">
+                        <h3>Sanitär Tech AG</h3>
+                        <p>Sanitär · Heizung · Solar</p>
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="22"
+                                height="22">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <div>
+                                <span>Riedhofstrasse 65</span><br>
+                                <span>8408 Winterthur</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="22"
+                                height="22">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                            <a href="tel:+41522024464">052 202 44 64</a>
+                        </div>
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="22"
+                                height="22">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22 6 12 13 2 6" />
+                            </svg>
+                            <a href="mailto:info@sanitaer-tech.ch">info@sanitaer-tech.ch</a>
+                        </div>
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" width="22"
+                                height="22">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <div>
+                                <span>24 / 7 Hotline</span><br>
+                                <span style="opacity:0.6">365 Tage im Jahr für Sie da</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo" style="margin-bottom:1rem;display:inline-flex">
+                        <img src="images/logo.svg" alt="Sanitär Tech" class="logo-img" style="height:36px">
+                    </a>
+                    <p>Ihr Fachmann für Sanitär, Heizung und Solar in Winterthur und Umgebung. Meisterbetrieb seit 2014.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#home">Home</a>
+                    <a href="#services">Dienstleistungen</a>
+                    <a href="#about">Über Uns</a>
+                    <a href="#contact">Kontakt</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#sanitaer">Sanitär</a>
+                    <a href="#heizung">Heizung</a>
+                    <a href="#solar">Solar</a>
+                    <a href="#visualisierung">3D Visualisierung</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontakt</h4>
+                    <a href="tel:+41522024464">052 202 44 64</a>
+                    <a href="mailto:info@sanitaer-tech.ch">info@sanitaer-tech.ch</a>
+                    <a href="https://wa.me/41522024464" target="_blank">WhatsApp</a>
+                    <a href="https://www.google.com/maps/dir//Riedhofstrasse+65,+8408+Winterthur"
+                        target="_blank">Anfahrt</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sanitär Tech AG, Winterthur. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
